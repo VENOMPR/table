@@ -1,0 +1,269 @@
+{
+  "users": [
+    {
+      "id": "u_1770051502619_7andw",
+      "user": "da",
+      "pass": "da",
+      "profile": {
+        "weddingDate": "2026-10-07T00:00:00.000Z",
+        "guestEstimate": 150
+      }
+    },
+    {
+      "id": "u_1770053401007_rupf1",
+      "user": "mirela",
+      "pass": "m",
+      "profile": {
+        "weddingDate": "2026-08-08T00:00:00.000Z",
+        "guestEstimate": 150
+      }
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj_1770051828639",
+      "ownerId": "u_1770051502619_7andw",
+      "elements": [
+        {
+          "id": "1770051989654",
+          "type": "table",
+          "shape": "round",
+          "x": 102.10670945853317,
+          "y": 71.31097740792862,
+          "width": 180,
+          "height": 180,
+          "rotation": 0,
+          "name": "1",
+          "capacity": 4,
+          "guests": [
+            "43423",
+            null,
+            null,
+            "122"
+          ]
+        },
+        {
+          "id": "1770051992994",
+          "type": "table",
+          "shape": "round",
+          "x": 121.17073406128839,
+          "y": 363.1372001731813,
+          "width": 180,
+          "height": 180,
+          "rotation": 0,
+          "name": "2",
+          "capacity": 4,
+          "guests": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "id": "1770051995164",
+          "type": "table",
+          "shape": "round",
+          "x": 838.1868245929655,
+          "y": 216.98440572251673,
+          "width": 180,
+          "height": 180,
+          "rotation": 0,
+          "name": "3",
+          "capacity": 4,
+          "guests": [
+            "4234324324",
+            "4234324",
+            "4234234",
+            "423423423"
+          ]
+        },
+        {
+          "id": "1770051997580",
+          "type": "table",
+          "shape": "round",
+          "x": 433.5274448602774,
+          "y": 385.13415163789887,
+          "width": 180,
+          "height": 180,
+          "rotation": 0,
+          "name": "4",
+          "capacity": 4,
+          "guests": [
+            null,
+            null,
+            null,
+            "4234"
+          ]
+        }
+      ],
+      "updatedAt": "2026-02-02T17:25:26.554Z"
+    },
+    {
+      "id": "proj_1770053433660",
+      "ownerId": "u_1770053401007_rupf1",
+      "elements": [
+        {
+          "id": "1770053478125",
+          "type": "table",
+          "shape": "round",
+          "x": 499.5596256783963,
+          "y": 744.4607117684291,
+          "width": 180,
+          "height": 180,
+          "rotation": 0,
+          "name": "1",
+          "capacity": 10,
+          "guests": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "id": "1770053665126",
+          "type": "table",
+          "shape": "round",
+          "x": 528.077069674062,
+          "y": 151.9984293961936,
+          "width": 180,
+          "height": 180,
+          "rotation": 0,
+          "name": "Masa 2",
+          "capacity": 10,
+          "guests": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            "dwqdw",
+            null
+          ]
+        },
+        {
+          "id": "1770053668740",
+          "type": "table",
+          "shape": "round",
+          "x": 102.944693707776,
+          "y": 482.293583031539,
+          "width": 180,
+          "height": 180,
+          "rotation": 0,
+          "name": "Masa 3",
+          "capacity": 10,
+          "guests": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "id": "1770053674405",
+          "type": "table",
+          "shape": "round",
+          "x": 868.182970447091,
+          "y": 161.80917653387715,
+          "width": 180,
+          "height": 180,
+          "rotation": 0,
+          "name": "Masa 4",
+          "capacity": 10,
+          "guests": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "id": "1770053676091",
+          "type": "table",
+          "shape": "round",
+          "x": 1223.004991926645,
+          "y": 169.98479914861343,
+          "width": 180,
+          "height": 180,
+          "rotation": 0,
+          "name": "Masa 5",
+          "capacity": 10,
+          "guests": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "id": "1770053839528",
+          "type": "stage",
+          "shape": "square",
+          "x": 847.3777525102682,
+          "y": 577.9290868089361,
+          "width": 635.4061955515473,
+          "height": 506.37444014527546,
+          "rotation": 0,
+          "name": "Scenă / Ring",
+          "guests": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "id": "1770053844714",
+          "type": "presidium",
+          "shape": "square",
+          "x": 407.15176347710565,
+          "y": 1156.6744603223608,
+          "width": 1060.4519780663247,
+          "height": 202.77030977757727,
+          "rotation": 0,
+          "name": "Prezidiu (Prezidențial)",
+          "capacity": 8,
+          "guests": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      ],
+      "updatedAt": "2026-02-02T17:38:01.987Z"
+    }
+  ]
+}
